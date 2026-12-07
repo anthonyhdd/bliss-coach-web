@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "variant": "belli",
+  "rev": "2026-12-07 premier fichier (rien de coupé)",
+  "blocks": {
+    "killSwitches": {
+      "value": {
+        "reviewAsk": false,
+        "launchSplash": false
+      }
+    }
+  }
+}
