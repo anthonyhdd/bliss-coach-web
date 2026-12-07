@@ -1,0 +1,48 @@
+---
+import Base from '../../layouts/Base.astro';
+
+// Belli has its own terms page: the medical limits below are specific to a food-intolerance
+// scanner and must stay in step with what the app itself says on its result screens.
+const name = 'Belli';
+---
+
+<Base title={`Terms of Use — ${name} | Bliss Coach`} description={`Terms of use for ${name}, a Bliss Coach app.`} bodyClass="article-page">
+  <article>
+    <header class="article-header">
+      <h1>Terms of Use — {name}</h1>
+      <p class="meta">Last updated December 7, 2026</p>
+    </header>
+    <div class="prose">
+      <p>These terms govern your use of <strong>{name}</strong>, a Bliss Coach iOS application, and this website. By using the app you agree to them.</p>
+
+      <h2>The service</h2>
+      <p>{name} estimates whether a meal, a packaged product or an ingredient label contains gluten or lactose, from a photo or a name. It also offers a symptom check, a food diary and an assistant for questions about food.</p>
+
+      <h2>Not medical advice</h2>
+      <ul>
+        <li><strong>Results are estimates and can be wrong.</strong> They are generated automatically from a photo or a description. A photo cannot show a hidden ingredient, a sauce, a shared fryer or cross-contamination. Always read the label or ask the kitchen before you eat.</li>
+        <li><strong>{name} does not diagnose.</strong> The symptom check describes patterns that are commonly associated with gluten or lactose; it is not a diagnosis of coeliac disease, wheat allergy, lactose intolerance or any other condition. Only a doctor can diagnose these.</li>
+        <li><strong>Do not stop eating gluten before being tested.</strong> Coeliac disease is tested while you are still eating gluten. If you suspect it, see a doctor first.</li>
+        <li><strong>Lactose intolerance is not a milk allergy.</strong> {name} looks for lactose, not for milk proteins. If you have a milk allergy, or any food allergy, do not rely on {name}.</li>
+        <li><strong>In an emergency</strong> — hives, swelling, difficulty breathing or repeated vomiting after eating — call your local emergency number.</li>
+      </ul>
+      <p>{name} is not a medical device and is not a substitute for professional medical or nutritional advice.</p>
+
+      <h2>Subscriptions and purchases</h2>
+      <p>Parts of the app require a paid plan, billed through your Apple ID: a weekly or quarterly auto-renewing subscription, or a one-time lifetime purchase. Prices, durations and any free-trial terms are shown in the app before purchase. If a free trial is offered, you are charged at the end of the trial unless you cancel at least 24 hours before it ends. Subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period, and can be managed or cancelled in your Apple ID settings. Purchases can be restored from Settings and the paywall.</p>
+
+      <h2>Acceptable use</h2>
+      <p>Don't misuse the app: no unlawful content, no attempts to extract or reverse-engineer the underlying models or services, and no use by children under the age indicated on the app's store listing.</p>
+
+      <h2>Your content</h2>
+      <p>You keep ownership of what you submit. You grant us the limited license needed to process it to deliver the service (see the <a href="/belli/privacy/">Privacy Policy</a>).</p>
+
+      <h2>Availability &amp; changes</h2>
+      <p>We may update, change, or discontinue features. We provide the service "as is" without warranties; to the extent permitted by law, our liability is limited to the amount you paid us in the twelve months preceding a claim.</p>
+
+      <h2>Contact</h2>
+      <p>Bliss Coach — <a href="mailto:anthony@blisscoach.app">anthony@blisscoach.app</a></p>
+      <p><a href="/belli/privacy/">Privacy Policy — {name}</a></p>
+    </div>
+  </article>
+</Base>
