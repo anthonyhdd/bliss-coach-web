@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "variant": "meilin",
-  "rev": "2026-11-25 suppression de bruit rallumée (porte Tony seul)",
+  "rev": "2026-12-08 Home v3 pour tous (fin du test tutor_home_v3_ab)",
   "blocks": {
     "rescueOffer": {
       "value": {
@@ -14,20 +14,7 @@
         "ttsStream": true,
         "noiseSuppression": false,
         "paywallTiming": true
-      },
-      "experiment": "tutor_home_v3_ab",
-      "arms": [
-        {
-          "arm": "classic_home",
-          "weight": 0.5,
-          "value": {
-            "ttsStream": true,
-            "noiseSuppression": false,
-            "paywallTiming": true,
-            "tutorHomeV3": true
-          }
-        }
-      ]
+      }
     },
     "updateGate": {
       "maxBinary": "1.0.5",
