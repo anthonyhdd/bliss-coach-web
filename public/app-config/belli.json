@@ -1,12 +1,13 @@
 {
   "schema": 1,
   "variant": "belli",
-  "rev": "2026-12-20 offre de rattrapage −50 % allumée (yearly_rescue approuvé par Apple)",
+  "rev": "2026-12-20 paywall toujours quittable (hardPaywall coupé, y compris pour le binaire 1.0.10)",
   "blocks": {
     "killSwitches": {
       "value": {
         "reviewAsk": false,
-        "launchSplash": false
+        "launchSplash": false,
+        "hardPaywall": true
       }
     },
     "rescueOffer": {
