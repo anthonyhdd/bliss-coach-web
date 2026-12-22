@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "variant": "belli",
-  "rev": "2026-12-20 paywall toujours quittable (hardPaywall coupé, y compris pour le binaire 1.0.10)",
+  "rev": "2026-12-22 clip journey_safe2 journey_safe3 journey_gluten2 journey_both2 journey_lactose2 journey_fodmap2",
   "blocks": {
     "killSwitches": {
       "value": {
@@ -14,6 +14,40 @@
       "value": {
         "enabled": true,
         "productId": "com.blisscoach.belli.yearly_rescue"
+      }
+    },
+    "clips": {
+      "value": {
+        "journey_safe2": {
+          "url": "https://bliss-coach.com/app-clips/belli/journey_safe2.db59f6d9e71fdbe3.mp4",
+          "sha": "db59f6d9e71fdbe3",
+          "bytes": 2587276
+        },
+        "journey_safe3": {
+          "url": "https://bliss-coach.com/app-clips/belli/journey_safe3.68dd66464a3b4461.mp4",
+          "sha": "68dd66464a3b4461",
+          "bytes": 2306856
+        },
+        "journey_gluten2": {
+          "url": "https://bliss-coach.com/app-clips/belli/journey_gluten2.6faa5e2ac72151fd.mp4",
+          "sha": "6faa5e2ac72151fd",
+          "bytes": 2815029
+        },
+        "journey_both2": {
+          "url": "https://bliss-coach.com/app-clips/belli/journey_both2.9d3271db27ad2ab9.mp4",
+          "sha": "9d3271db27ad2ab9",
+          "bytes": 3000113
+        },
+        "journey_lactose2": {
+          "url": "https://bliss-coach.com/app-clips/belli/journey_lactose2.76a6251b2633e1c7.mp4",
+          "sha": "76a6251b2633e1c7",
+          "bytes": 3185096
+        },
+        "journey_fodmap2": {
+          "url": "https://bliss-coach.com/app-clips/belli/journey_fodmap2.af4ce5533cba960a.mp4",
+          "sha": "af4ce5533cba960a",
+          "bytes": 2884711
+        }
       }
     }
   }
