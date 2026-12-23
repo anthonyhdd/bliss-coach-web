@@ -1,13 +1,14 @@
 {
   "schema": 1,
   "variant": "belli",
-  "rev": "2026-12-22 paywall 50/50 cartes contre animation",
+  "rev": "2026-12-23 ecran 3 jours offerts avant le paywall",
   "blocks": {
     "killSwitches": {
       "value": {
         "reviewAsk": false,
         "launchSplash": false,
-        "hardPaywall": true
+        "hardPaywall": true,
+        "belliDirectPaywall": true
       }
     },
     "rescueOffer": {
