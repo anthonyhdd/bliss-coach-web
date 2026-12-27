@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "variant": "belli",
-  "rev": "2026-12-27 sans rappel de fin d essai",
+  "rev": "2026-12-27 paywall animation pour tous",
   "blocks": {
     "killSwitches": {
       "value": {
@@ -53,19 +53,9 @@
       }
     },
     "belliPaywall": {
-      "experiment": "belli_paywall_v1",
       "value": {
-        "layout": "cards"
-      },
-      "arms": [
-        {
-          "arm": "hero",
-          "weight": 0.5,
-          "value": {
-            "layout": "hero"
-          }
-        }
-      ]
+        "layout": "hero"
+      }
     }
   }
 }
