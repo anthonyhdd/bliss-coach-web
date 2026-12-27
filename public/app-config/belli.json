@@ -1,14 +1,15 @@
 {
   "schema": 1,
   "variant": "belli",
-  "rev": "2026-12-27 prix directement, sans ecran 3 jours offerts",
+  "rev": "2026-12-27 sans rappel de fin d essai",
   "blocks": {
     "killSwitches": {
       "value": {
         "reviewAsk": false,
         "launchSplash": false,
         "hardPaywall": true,
-        "belliDirectPaywall": false
+        "belliDirectPaywall": false,
+        "trialEndReminder": true
       }
     },
     "rescueOffer": {
