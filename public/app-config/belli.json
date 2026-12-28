@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "variant": "belli",
-  "rev": "2026-12-27 paywall animation pour tous",
+  "rev": "2026-12-28 onboarding demo du scan pour tous",
   "blocks": {
     "killSwitches": {
       "value": {
@@ -55,6 +55,12 @@
     "belliPaywall": {
       "value": {
         "layout": "hero"
+      }
+    },
+    "belliOnboarding": {
+      "minBinary": "1.0.13",
+      "value": {
+        "step": "film"
       }
     }
   }
