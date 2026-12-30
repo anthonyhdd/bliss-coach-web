@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "variant": "sofia",
-  "rev": "2026-11-25 suppression de bruit rallumée (porte Tony seul)",
+  "rev": "2026-12-30 test notifications légères (light_nudges_v1)",
   "blocks": {
     "rescueOffer": {
       "value": {
@@ -61,6 +61,23 @@
           "weight": 0.5,
           "value": {
             "preselectedPlan": "primary"
+          }
+        }
+      ]
+    },
+    "nudges": {
+      "experiment": "light_nudges_v1",
+      "value": {
+        "mode": "standard",
+        "since": "2026-12-31"
+      },
+      "arms": [
+        {
+          "arm": "light",
+          "weight": 0.5,
+          "value": {
+            "mode": "light",
+            "since": "2026-12-31"
           }
         }
       ]
