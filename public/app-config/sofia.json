@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "variant": "sofia",
-  "rev": "2027-01-01 annuel présélectionné pour tous (fin du test tutor_yearly_preselect)",
+  "rev": "2027-01-02 test notifications légères éteint, à relancer avec la prochaine version",
   "blocks": {
     "rescueOffer": {
       "value": {
@@ -56,23 +56,6 @@
       "value": {
         "preselectedPlan": "primary"
       }
-    },
-    "nudges": {
-      "experiment": "light_nudges_v1",
-      "value": {
-        "mode": "standard",
-        "since": "2026-12-31"
-      },
-      "arms": [
-        {
-          "arm": "light",
-          "weight": 0.5,
-          "value": {
-            "mode": "light",
-            "since": "2026-12-31"
-          }
-        }
-      ]
     }
   }
 }
